@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.python-version
+.mypy_cache/
+.pytest_cache/
+
+# Virtual env
+.venv/
+venv/
+
+# Editors/IDE
+.vscode/
+.idea/
+
+# Environment/config
+.env
+*.env.local
+
+# Data/output
+data.db
+output/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+
+# Misc
+.DS_Store
